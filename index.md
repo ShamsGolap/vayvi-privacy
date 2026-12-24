@@ -8,7 +8,7 @@ description: Politique de confidentialité de l'application Android Vayvi publi�
 
 **Informations juridiques complémentaires : [Conditions générales d’utilisation de Vayvi](./cgu.html).**
 
-**Dernière mise à jour : 17 novembre 2026**
+**Dernière mise à jour le 24 décembre 2026**
 
 Version concernée : Vayvi 0.3.0+7, Android `com.golappstudio.vayvi`.
 
@@ -20,7 +20,10 @@ Cette version inclut notamment la boussole intérieure, les défis, le journal �
 > **En bref**
 >
 > Les évaluations et informations relationnelles de Vayvi sont enregistrées localement sur ton appareil et ne sont pas transmises à GolApp Studio.  
-> Vayvi utilise toutefois Google Mobile Ads et Google UMP pour la publicité et la gestion des choix de confidentialité ; ces services peuvent traiter des données techniques.  
+> Google Mobile Ads et Google UMP peuvent traiter des données techniques pour la publicité et les choix de confidentialité.
+>
+> Dans la candidate 0.4.0+8, RevenueCat peut être contacté dès le démarrage, même si tu ne fais aucun achat.
+>
 > Si tu contactes GolApp Studio par e-mail, les informations que tu envoies sont traitées afin de répondre à ta demande.
 
 ## 1. Éditeur et responsable du traitement
@@ -87,7 +90,7 @@ Les emplacements actuellement prévus sont :
 
 La première finalisation ne déclenche pas d'interstitiel. Des limites de fréquence sont appliquées afin d'éviter des affichages trop rapprochés. Une annonce non disponible ne bloque pas la navigation.
 
-**Vayvi+ bloque les annonces pour un droit Premium actif.** La version 0.3.0+7 actuellement diffusée sur Google Play demeure une version de test sans paiement réel. Une prochaine version est en préparation avec des achats intégrés vérifiés par RevenueCat et facturés par Google Play après activation du compte marchand. Les APK Preview indépendantes utilisent uniquement le Test Store RevenueCat : leurs transactions sont fictives et les publicités sont des annonces de test.
+**Test fermé 0.3.0+7** — Aucun paiement réel n’est proposé. Les APK Preview indépendantes utilisent des annonces de test et peuvent simuler des achats dans le magasin de test RevenueCat. Dans la candidate 0.4.0+8, Vayvi+ désactive les annonces lorsque le droit est actif.
 
 Aucune publicité récompensée réelle n'est utilisée dans cette version et les Signaux majeurs restent gratuits.
 
@@ -127,19 +130,19 @@ Documentation Google UMP :
 
 Vayvi n'intègre pas Firebase Analytics ni Google Analytics comme outil d'analyse applicative propre à Vayvi. Cela n'exclut pas les mesures techniques réalisées par le SDK publicitaire.
 
-## Paiements et abonnements — prochaine version en préparation
+### Achats et abonnements dans la candidate 0.4.0+8
 
-**Important : ces informations décrivent une évolution en préparation et non des achats déjà disponibles dans la version 0.3.0+7 de Google Play.** Vayvi+ proposera les formules mensuelle, annuelle et achat unique « À vie ». Les prix et conditions effectivement facturés seront toujours ceux affichés par Google Play avant confirmation. Les tarifs français envisagés sont 3,99 € par mois, 29,99 € par an et 59,99 € une fois ; ils peuvent varier selon le pays et le magasin.
+**Ces fonctions sont en préparation.** Les [conditions d’utilisation](./cgu.html) décrivent les formules envisagées. Google Play assurera le paiement des achats réels. Vayvi n’enregistre pas ton numéro de carte bancaire.
 
-L'application utilisera RevenueCat pour présenter les offres, recevoir la confirmation d'un droit Vayvi+, restaurer des achats et identifier le renouvellement ou l'expiration des abonnements. Le SDK peut traiter un identifiant d'acheteur généré automatiquement, les identifiants de produit, les dates et états d'abonnement, des informations nécessaires à la validation des transactions et des diagnostics techniques. Les opérations de paiement sont traitées par Google Play ; Vayvi n'enregistre pas le numéro de carte bancaire.
+Lorsque le service d’achat est configuré, Vayvi peut contacter RevenueCat dès le démarrage ou à la reprise de l’application pour vérifier tes droits et charger les offres, même si tu ne fais aucun achat. RevenueCat génère un identifiant aléatoire conservé sur ton appareil et peut déduire ton pays de l’adresse IP. Pour vérifier ou restaurer les droits Vayvi+, RevenueCat traite l’historique des achats de l’application, notamment les identifiants de produits, les données de validation des transactions, les dates et le statut des abonnements.
 
 **Les données de journal, évaluations, boussole, flags privés et scores ne sont pas transmises à RevenueCat par Vayvi.** Ces informations restent enregistrées localement. La suppression des données locales ou la désinstallation de Vayvi ne résilie pas automatiquement un abonnement Google Play. La gestion ou résiliation s'effectue dans les [abonnements Google Play](https://play.google.com/store/account/subscriptions) et l'accès payé reste généralement disponible jusqu'à la fin de la période déjà acquittée, suivant le statut retourné par le magasin. L'achat « À vie » n'est pas un abonnement renouvelable.
 
-Voir les [informations sur la confidentialité de RevenueCat](https://www.revenuecat.com/privacy/) et la [politique de Google](https://policies.google.com/privacy?hl=fr). Les données techniques de paiement et leur durée de conservation sont soumises aux conditions de ces fournisseurs. La fiche Google Play « Sécurité des données » devra être réévaluée avant le déploiement d'une version intégrant les achats.
+Consulte la [documentation de RevenueCat sur les données traitées](https://www.revenuecat.com/docs/platform-resources/google-platform-resources/google-plays-data-safety), sa [politique de confidentialité](https://www.revenuecat.com/privacy/) et celle de [Google](https://policies.google.com/privacy?hl=fr).
 
 ### Quotas locaux de la candidate Vayvi 0.4.0+8
 
-Dans la candidate, **Vayvi Free conserve au maximum 5 évaluations enregistrées** sur l'appareil, **2 relations suivies simultanément** et **4 nouveaux points par relation sur une période glissante de 30 jours**. Vayvi+ supprime ces plafonds lorsqu'un droit actif est confirmé par RevenueCat (ou simulé uniquement dans la Preview). La lecture, la modification, le partage et la suppression des évaluations existantes restent possibles. Pour créer une nouvelle évaluation lorsqu'il y en a déjà cinq, il faut **en supprimer définitivement une ou activer Vayvi+** : aucune fonction d'archivage n'est proposée. Une expiration Premium ne supprime ni ne masque les contenus déjà enregistrés, même lorsque leur nombre dépasse le quota Free. Les nouvelles créations sont alors limitées.
+Les plafonds gratuits s’appliquent aux nouvelles créations. **L’expiration de Vayvi+ n’efface aucune évaluation**, même au-delà de cinq. Les évaluations standard restent modifiables. Tu peux consulter les évaluations personnalisées, mais leur modification nécessite un droit Vayvi+ actif et les critères d’origine. Les [CGU de Vayvi, section 4](./cgu.html) détaillent les plafonds et les droits associés.
 
 Pour respecter ces plafonds, l'application conserve **localement** dans SQLite le nombre d'évaluations enregistrées, les dates des points et un indicateur distinguant les points créés dans le quota Free des points créés avec Vayvi+. Les points existant avant l'introduction de cette fonction ne sont pas imputés rétroactivement. **Les évaluations, les compteurs, ces indicateurs et les dates de suivi ne sont pas transmis à RevenueCat.** Les données de facturation traitées par les fournisseurs sont décrites séparément ci-dessus.
 
@@ -147,7 +150,7 @@ Pour respecter ces plafonds, l'application conserve **localement** dans SQLite l
 
 Vayvi peut utiliser des permissions Android nécessaires à certaines fonctions :
 
-- **Internet et état du réseau** : notamment pour Google Mobile Ads et UMP ;
+- **Internet et état du réseau** pour Google Mobile Ads, UMP et, dans la candidate configurée, RevenueCat et Google Play ;
 - **identifiant publicitaire / API publicitaires Android** : selon les capacités de l'appareil et les règles applicables ;
 - **biométrie** : pour la protection optionnelle des zones privées ;
 - **notifications** : uniquement si tu actives le rappel quotidien de Moi ;
@@ -205,7 +208,7 @@ Cette action concerne les données locales gérées par Vayvi. Elle ne supprime 
 
 - les choix de consentement mémorisés par UMP ;
 - certains compteurs techniques locaux liés à la fréquence publicitaire ;
-- les données éventuellement traitées ou conservées par Google ;
+- les données conservées par Google ou, dans la candidate, par RevenueCat, notamment les historiques d’achat ;
 - les copies éventuellement créées par Android, le fabricant de l'appareil ou une application à laquelle tu as volontairement partagé une carte.
 
 Lorsque UMP l'exige, les choix publicitaires peuvent être revus via **Options de confidentialité**.
