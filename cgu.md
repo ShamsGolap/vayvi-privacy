@@ -6,9 +6,9 @@ description: Conditions d'utilisation de l'application mobile Vayvi publiée par
 
 # Conditions générales d’utilisation de Vayvi
 
-**Version des CGU : 1.2 — 17 novembre 2026**
+**Version des CGU — 1.3, 24 décembre 2026**
 
-Ces conditions présentent simplement ce que propose Vayvi et les règles qui accompagnent son utilisation. Elles distinguent la version Android 0.3.0+7 effectivement distribuée en test fermé de la candidate 0.4.0+8 encore en préparation. La politique de confidentialité est un document distinct.
+Ces conditions concernent le test fermé Android de Vayvi 0.3.0+7. Les indications sur la candidate 0.4.0+8 décrivent les fonctionnalités en préparation et ne constituent pas une offre de vente.
 
 ## 1. Qui propose Vayvi ?
 
@@ -16,7 +16,9 @@ Vayvi est développée et proposée sous le nom **GolApp Studio**, exploité par
 
 Pour toute question ou pour signaler un problème : **golappstudio.support@gmail.com**.
 
-La [politique de confidentialité](./) explique le traitement des données et les informations relatives aux services publicitaires.
+**Lien direct vers ces conditions** — [CGU de Vayvi](https://shamsgolap.github.io/vayvi-privacy/cgu.html)
+
+La [politique de confidentialité](./) explique le traitement des données, y compris par les services de publicité et d’achat.
 
 ## 2. À quoi sert Vayvi ?
 
@@ -38,15 +40,19 @@ Pendant le test fermé Android, l’accès peut nécessiter l’ajout préalable
 
 ## 4. Gratuité, publicités et Vayvi+
 
-La version Android proposée actuellement est gratuite, sans achat intégré ni abonnement facturé par GolApp Studio.
+**Test fermé Android 0.3.0+7** — Cette version est gratuite, sans achat intégré ni abonnement facturé.
 
-La version gratuite peut afficher des publicités gérées par Google Mobile Ads ; leurs modalités et les choix de confidentialité sont expliqués dans la [politique de confidentialité](./).
+La version gratuite peut afficher des publicités gérées par Google Mobile Ads. La [politique de confidentialité](./) explique les choix possibles.
 
-**La version 0.3.0+7 actuellement disponible en test fermé Google Play ne propose pas d'achat payant Vayvi+.** Les APK Preview peuvent utiliser un Test Store RevenueCat, avec achats et renouvellements fictifs sans prélèvement.
+**Preview** — Les achats et renouvellements simulés dans le magasin de test RevenueCat ne donnent lieu à aucun prélèvement. Ils ne créent aucun droit payant sur Google Play.
 
-**Limites fonctionnelles de la candidate 0.4.0+8 (non distribuée sur Google Play) :** Vayvi Free permet de conserver au maximum **5 évaluations enregistrées**, de suivre **2 relations simultanément** et d'ajouter **4 nouveaux points de suivi par relation sur 30 jours glissants**. À 5 évaluations, la création d'une nouvelle évaluation nécessite d'en supprimer définitivement une ou de passer à Vayvi+ ; **aucun archivage** n'est proposé. Consulter, modifier ou partager les évaluations existantes reste possible. Vayvi+ supprime les quotas de création. Après expiration du Premium, les données ne sont pas supprimées et les points précédemment créés sous Premium ne consomment pas rétroactivement les quotas Free. Les achats réels ne sont pas encore disponibles dans la version 0.3.0+7 distribuée.
+**Candidate 0.4.0+8**
 
-**Une prochaine version prévoit des achats Google Play vérifiés par RevenueCat** : mensuel, annuel et achat unique « À vie ». Tarifs de lancement envisagés pour la France : 3,99 € par mois, 29,99 € par an et 59,99 € une fois. Les prix localisés, taxes, périodes et modalités affichés dans Google Play avant confirmation prévalent. Les abonnements se renouvellent selon les conditions du magasin et peuvent être résiliés depuis [Google Play](https://play.google.com/store/account/subscriptions), sans supprimer les données personnelles locales. Les modalités légales d'achat et les informations précontractuelles devront être finalisées avant le lancement du paiement réel.
+Dans Vayvi Free, tu peux créer une évaluation si tu en as moins de cinq enregistrées. Si tu en as déjà cinq ou plus, tu dois soit en supprimer définitivement pour revenir à quatre ou moins, soit activer Vayvi+ pour lever cette limite. Il n’y a pas d’archivage. Tu peux aussi suivre jusqu’à deux relations simultanément et ajouter quatre nouveaux points par relation sur trente jours glissants.
+
+**Si Vayvi+ expire**, tes données restent consultables, y compris au-delà des plafonds gratuits. Les limites s’appliquent aux nouvelles créations. Les points ajoutés pendant la période Vayvi+ ne sont pas décomptés rétroactivement. Tu peux toujours modifier une évaluation standard. **Modifier une évaluation enregistrée avec un catalogue personnalisé nécessite un droit Vayvi+ actif** et la disponibilité de la version des critères utilisée à l’origine. Tu peux partager ou supprimer tes évaluations existantes sans Vayvi+.
+
+**Achats envisagés** — Les formules à l’étude pour la France sont l’abonnement mensuel à 3,99 €, l’abonnement annuel à 29,99 € et l’achat unique « À vie » à 59,99 €. Les prix et modalités applicables seront indiqués avant confirmation dans Google Play. Tu pourras gérer ou résilier un abonnement depuis [Google Play](https://play.google.com/store/account/subscriptions). Supprimer Vayvi ne résilie pas un abonnement. La restauration d’un achat vérifie tes droits auprès du magasin. Elle ne récupère pas les évaluations ni les notes effacées de ton appareil.
 
 ## 5. Tes contenus et le respect des autres
 
@@ -62,7 +68,7 @@ Les évaluations, les notes du journal, la boussole et les autres données perso
 
 Tu peux supprimer des données dans l’application, notamment depuis **Paramètres → Supprimer toutes mes données**. Une désinstallation ou un effacement peut rendre les données irrécupérables. Vayvi ne garantit pas leur restauration sur un autre appareil.
 
-Les services publicitaires et les messages que tu envoies volontairement au support peuvent impliquer des traitements distincts : consulte la [politique de confidentialité](./).
+Les services publicitaires, la gestion des achats dans la candidate et les messages envoyés volontairement au support font l’objet de traitements distincts détaillés dans la [politique de confidentialité](./).
 
 ## 7. Disponibilité et tests
 
